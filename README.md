@@ -42,6 +42,17 @@ App Store 标价与网页订阅价可能不同。本项目不查询用户账户�
 
 维护者的 [订阅购买与到账核对指南](https://gptpro20.com/blog/gpt-topup-guide/) 说明套餐选择、结账金额及权益核对。`gptpro20.com` 与 `shop.shaihr.cn` 共用同一自营商城，不是两个独立报价渠道；是否购买由读者自行决定，具体商品条件与应付金额须在下单前核实。
 
+## 购买指南
+
+查完价格，下一步是开通。下面几篇指南把每条路径的成本、风险和适用人群写清楚（价格核实日期：2026-12-19）：
+
+- [国内怎么买 ChatGPT Plus：四种路径对比](guides/chatgpt-plus.md)
+- [Gemini 购买指南：学生免费一年（12 月 31 日截止）](guides/gemini.md)
+- [Claude Pro / Max 购买指南](guides/claude.md)
+- [封号原因与避坑：为什么代充会封号](guides/ban-avoidance.md)
+- [X Plus / Grok 订阅指南](guides/x-grok.md)
+- [指南总览与价格一览](guides/README.md)
+
 ## 本地运行
 
 需要 Node.js **22.13 或更高版本**，以及 **pnpm 11.25.0**。
