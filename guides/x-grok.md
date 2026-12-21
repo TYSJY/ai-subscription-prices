@@ -2,7 +2,7 @@
 
 X 的订阅（2026-10-12 新版体系）和 Grok 是绑定的：订阅 X 同时获得 Grok 权益。先看档位，再决定买哪档。
 
-> 价格核实日期：2026-12-19。
+> 价格核实日期：2026-12-21。
 
 ## 档位对比
 
@@ -24,7 +24,7 @@ Premium 独占：Grok Bot、视频生成、Grok Build 云端智能体与自动�
 ## 国内开通
 
 - 官网自购需要境外支付方式；苹果内购价格更高，且 iOS 订阅的档位变更要在苹果订阅管理里操作。
-- 代充（自己的 X 账号开通）省去支付问题。哈基米AI社区参考价（2026-12-19 核实）：X Plus ¥64/月、X Premium ¥240/月，下单秒发、自助兑换、30 天质保。商店：[gptpro20.com](https://gptpro20.com/?utm_source=github&utm_medium=guides&utm_campaign=ai-subscription-prices)
+- 代充（自己的 X 账号开通）省去支付问题。哈基米AI社区参考价（2026-12-21 核实）：X Plus ¥64.06/月、X Premium ¥240.22/月，手工交付、30 天质保（以商品页为准）；支付宝/微信支付 1% 手续费、USDT 免手续费，最终以结算页为准。商店：[gptpro20.com](https://gptpro20.com/?utm_source=github&utm_medium=guides&utm_campaign=ai-subscription-prices)
 - 促销提醒：X/Grok 偶有「首月半价」类回归优惠（如 2026-12 的 Premium 首月 $15），这类优惠通常限时且次月自动按原价续费，领取后记得设取消提醒；核实优惠时看 grok.com 的账单页，不要只看苹果订阅页。
 
 ## 避坑
@@ -35,4 +35,4 @@ Premium 独占：Grok Bot、视频生成、Grok Build 云端智能体与自动�
 
 ---
 
-价格核实：2026-12-19 · 维护：哈基米AI社区
+价格核实：2026-12-21 · 维护：哈基米AI社区

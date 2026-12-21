@@ -2,7 +2,7 @@
 
 国内想用 ChatGPT Plus、Gemini、Claude、Grok 订阅，卡点通常就三个：**支付**（国内卡刷不过）、**地区**（账号地区不支持）、**封号**（渠道不对）。这个仓库把每条开通路径的真实成本、风险和适用人群写清楚，价格数据标注核实日期，持续更新。
 
-> 价格核实日期：2026-12-19。下单前以各平台页面实时价格为准。
+> 价格核实日期：2026-12-21。下单前以各平台页面实时价格为准。
 
 ## 快速导航
 
@@ -13,20 +13,24 @@
 | [Claude Pro / Max 购买指南](claude.md) | 五种开通路径、地区与支付的坑 |
 | [封号原因与避坑：为什么代充会封号](ban-avoidance.md) | 一卡多用、IP 乱跳、拼车、虚拟卡 |
 | [X Plus / Grok 订阅指南](x-grok.md) | X 订阅档位、Grok 功能差异 |
+| [GPT-6.3 上线后 Plus 额度够用吗：额度排障指南](gpt63-quota.md) | 额度 ×3 怎么算、撞限额怎么办、找不到模型排查 |
+| [代充平台怎么选：下单前检查清单](platform-checklist.md) | 六条必查项、七条红旗信号，付款前逐项对照 |
+| [Gemini Ultra ¥750/月值不值：和 Pro 的真实差距](ultra-value.md) | 额度、Deep Think、存储、编程试点权益对比 |
+| [ChatGPT 打不开 ≠ 封号：五种情况逐个排查](chatgpt-not-opening.md) | 故障、网络、登录失效、订阅到期、真封号，五分钟定位 |
 
-## 当前价格一览（2026-12-19 核实）
+## 当前价格一览（2026-12-21 核实）
 
 | 订阅 | 官方价 | 哈基米AI社区（自助商店） | 备注 |
 |---|---|---|---|
-| ChatGPT Plus | $20/月 | ¥127/月 | GPT-6.3 上线后 Plus 额度为原来的 3 倍，价格不变 |
+| ChatGPT Plus | $20/月 | ¥127/月（美区 ¥155/月） | GPT-6.3 上线后 Plus 额度为原来的 3 倍，价格不变 |
 | Gemini AI Pro | $19.99/月 | ¥145/月 | 含 5TB 存储（不是 2TB，老教程已过期） |
 | Gemini AI Ultra 20TB | $99.99/月 | ¥750/月 | 第三方编程智能体试点开放至 2027-01-09 |
 | Gemini AI Ultra 30TB | $199.99/月 | ¥1,480/月 | Ultra 仅月付，无年付折扣 |
-| X Plus | $8/月 | ¥64/月 | 含基础 Grok、蓝标、减少广告 |
-| X Premium | $30/月 | ¥240/月 | Grok Bot、视频生成、4 倍用量池 |
-| Claude Pro / Max | $20 / $100 每月 | 见商店页面 | Max 为 Pro 的 5 倍用量 |
+| X Plus | $8/月 | ¥64.06/月 | 含基础 Grok、蓝标、减少广告 |
+| X Premium | $30/月 | ¥240.22/月 | Grok Bot、视频生成、4 倍用量池 |
+| Claude Pro / Max / Ultra | $20 / $100 / $200 每月 | ¥192 / ¥870 / ¥1,850 每月 | iOS 美区开通；商店商品名 Max 5X / Max 20X 对应官方 Max / Ultra 档位 |
 
-自助商店：[gptpro20.com](https://gptpro20.com/?utm_source=github&utm_medium=guides&utm_campaign=ai-subscription-prices)（下单秒发卡密、自助兑换、30 天质保；支付宝/微信支付 3% 手续费，USDT 免手续费）。
+自助商店：[gptpro20.com](https://gptpro20.com/?utm_source=github&utm_medium=guides&utm_campaign=ai-subscription-prices)（卡密商品下单秒发、自助兑换，手工交付商品以商品页为准；30 天质保；支付宝/微信支付手续费多数商品 3%、X 商品 1%，USDT 免手续费，最终以结算页为准）。
 
 ## 先说结论：哪种路径适合你
 
@@ -41,4 +45,4 @@
 
 ---
 
-维护：哈基米AI社区 · 更新：2026-12-19
+维护：哈基米AI社区 · 更新：2026-12-21
